@@ -101,7 +101,7 @@
    borderRadius: 48, background: 'linear-gradient(135deg, #6622ee, #0088ff)',
    display: 'flex', alignItems: 'center', justifyContent: 'center',
  }}>
-   <img src={github.user.avatarUrl} width={88} height={88} style={{ borderRadius: 44 }} />
+   <img src="https://raw.githubusercontent.com/venkatesh874/venkatesh874/main/icons/avatar.jpg" width={88} height={88} style={{ borderRadius: 44, objectFit: 'cover' }} />
  </div>
 
  <div style={{ display:'flex', flexDirection:'column', marginLeft:168, gap:8, zIndex: 10 }}>
