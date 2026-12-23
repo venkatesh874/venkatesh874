@@ -109,7 +109,7 @@
      Venkatesh Kulkarni
    </div>
    <div style={{ display:'flex', fontSize:15, color:'rgba(180,165,255,0.8)', fontWeight:400, letterSpacing:'0.3px' }}>
-     {github.user.bio || 'Full-Stack Engineer · Competitive Programmer · Open Source'}
+     {github.user.bio || 'Building fast web experiences with React & Python-powered data workflows'}
    </div>
    <div style={{ display:'flex', gap:8, marginTop:6 }}>
      {['React', 'Python', 'Tailwind CSS', 'Vite'].map(function(tag) {
@@ -439,5 +439,9 @@
   ]}
 />
 ```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/venkatesh874/venkatesh874/snake-output/snake.svg" alt="Contribution snake animation" />
+</p>
 
 <p align="center"><sub>𝗉𝗈𝗐𝖾𝗋𝖾𝖽 𝖻𝗒 <a href="https://github.com/collectioneur/readme-aura">𝗋𝖾𝖺𝖽𝗆𝖾-𝖺𝗎𝗋𝖺</a></sub></p>

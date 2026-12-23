@@ -8,4 +8,8 @@
 <a href="https://www.linkedin.com/in/venkatesh-kulkarni-"><img src="./.github/assets/readme-aura-component-3-e6f7711d.svg" width="120" height="44" /></a><a href="https://www.instagram.com/venkatesh_kulkarni_18/"><img src="./.github/assets/readme-aura-component-4-bbaeb461.svg" width="138" height="44" /></a><a href="http://mastodon.social/@venkatesh2006"><img src="./.github/assets/readme-aura-component-5-63545ca7.svg" width="130" height="44" /></a><a href="mailto:venkatesh.kulkarni1313@gmail.com"><img src="./.github/assets/readme-aura-component-6-16737931.svg" width="110" height="44" /></a><a href="https://github.com/venkatesh874"><img src="./.github/assets/readme-aura-component-7-b4a0b92d.svg" width="130" height="44" /></a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/venkatesh874/venkatesh874/snake-output/snake.svg" alt="Contribution snake animation" />
+</p>
+
 <p align="center"><sub>𝗉𝗈𝗐𝖾𝗋𝖾𝖽 𝖻𝗒 <a href="https://github.com/collectioneur/readme-aura">𝗋𝖾𝖺𝖽𝗆𝖾-𝖺𝗎𝗋𝖺</a></sub></p>
