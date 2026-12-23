@@ -10,7 +10,7 @@
 
 <br clear="both">
 
-<picture data-importer="pacman">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venkatesh874/venkatesh874/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/venkatesh874/venkatesh874/pacman-output/galaga-contribution-graph.svg?game=galaga">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/venkatesh874/venkatesh874/pacman-output/galaga-contribution-graph.svg?game=galaga">
